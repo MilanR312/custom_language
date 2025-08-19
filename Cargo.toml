@@ -1,0 +1,9 @@
+[package]
+name = "custom_language"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+chumsky = { version = "0.10.1", features = ["pratt"] }
+logos = "0.15.1"
+salsa = "0.23.0"
